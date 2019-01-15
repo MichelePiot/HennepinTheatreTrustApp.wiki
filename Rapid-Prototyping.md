@@ -18,3 +18,5 @@ While refining the feedback of the prototypes, the key design objectives were de
 * Encouraging for users to get involved within the community
 * Simple
 * Fit culture of current teens (favorites, inclusion of social media, new feed, easily connect with each other)
+
+The rapid prototypes were tested on a small group of area high school students engaged in a theatre class as well as anyone within the high school community who was looking to get more involved in theatre. 
