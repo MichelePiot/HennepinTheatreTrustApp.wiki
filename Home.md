@@ -1,1 +1,1 @@
-Welcome to the BrochureDesign wiki!
+Welcome to the Hennepin Theatre Trust App Design wiki!
